@@ -1,0 +1,8 @@
+What I have learned so far:
+
+- What Git is and what GitHub is
+- The difference between Git and GitHub
+- How to install Git and why we use Git and GitHub
+- How to upload a project using Git
+- How to write commit messages
+- How to create a repository on GitHub
